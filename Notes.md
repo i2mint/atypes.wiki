@@ -2,9 +2,9 @@
 
 ![image](https://user-images.githubusercontent.com/1906276/134739932-6476eb4f-0755-4493-9c3b-597e6f461d09.png)
 
-### Vocabulary
+## Vocabulary
 
-## Nouns
+### Nouns
 - **Source**: Specification of source input (not input itself)
 - **Reader**: Example, a generator of source data
 - **Generator**: Iterable component
