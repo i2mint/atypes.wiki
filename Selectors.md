@@ -1,3 +1,7 @@
+An [annotation](https://github.com/otosense/atypes/wiki/Annotations) is made up of a reference and (optionally) information about the referenced items(s). 
+The reference is a specification of what item(s) the information is about, or simply we wish to single out:
+It acts as a selector. 
+
 These categories are crucially meant for us developers, so we[ separate concerns](https://en.wikipedia.org/wiki/Separation_of_concerns), [invert control](https://en.wikipedia.org/wiki/Inversion_of_control), and all that jazz.
 But the level I’m talking about here is directly meant to express the space where product design can take place.
  
@@ -11,8 +15,6 @@ selecting data from your account, getting a selection in the form of references 
 then if the section size is more than 200, you’ll need to use a subset selector (or filter) to choose “the best” 200 (according to the context, best means something different)
 
 Note: An s-word! SElector (Sound Elector)
-
-Note: A selection is a special case of an annotation (more on that later)
 
 # Examples
 
@@ -36,8 +38,6 @@ Note in the flow below that two Selectors (i.e. selection RULES) are chained wit
 Could call it “Selection Rule”, “Selection Logic”, “Abstract Selection” or “Selection Definition”?
 Usually, if the data is static (i.e. doesn’t change), a selector will give you the same selection anytime you apply it. 
 
-A selector is a special case of an annotation. Regardless of what metadata is associated with the annotation, 
-the annotated object(s) are essentially "selected" by the annotation's reference. 
  
 ## Swidgets
 
