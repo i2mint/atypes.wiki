@@ -1,6 +1,6 @@
-An [annotation](https://github.com/otosense/atypes/wiki/Annotations) is made up of a reference and (optionally) information about the referenced items(s). 
-The reference is a specification of what item(s) the information is about, or simply we wish to single out:
-It acts as a selector. 
+An [annotation](https://github.com/otosense/atypes/wiki/Annotations) 
+is a (very general) abstraction meant to represent any situation where we need to single out some item(s) and, optionally, record some information about it. It's the combination of a [selector](https://github.com/otosense/atypes/wiki/Selectors) and associated information. 
+In this document, we'll discuss this selector aspect.
 
 These categories are crucially meant for us developers, so we[ separate concerns](https://en.wikipedia.org/wiki/Separation_of_concerns), [invert control](https://en.wikipedia.org/wiki/Inversion_of_control), and all that jazz.
 But the level I’m talking about here is directly meant to express the space where product design can take place.
