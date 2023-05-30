@@ -1,3 +1,5 @@
+_Note: Some of these concepts/words/definitions are deprecated_
+
 # Annotations
 
 What’s an annotation?
