@@ -1,4 +1,4 @@
-_Note: Some of these concepts/words/definitions are deprecated_
+_Note: Some of these concepts/words/definitions are deprecated, or meanings have drifted._
 
 # Annotations
 
