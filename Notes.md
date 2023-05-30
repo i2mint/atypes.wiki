@@ -7,6 +7,7 @@
 ### Nouns
 - **Source**: Specification of source input (not input itself)
 - **Reader**: Example, a generator of source data
+- **Selector**: Selects data
 - **Generator**: Iterable component
 - **Buffer**: Temporarily saves a limited amount of data
 - **Segment**: data that occurred during a given time interval
@@ -30,6 +31,10 @@
 - **Select**: Filter, extract, restructure, prepare, ...
 - **Do**: Retrieve, transform, store, compute, ...
 
+
+## See also:
+
+[Examples of selectors](https://github.com/otosense/atypes/wiki/Selectors#appendix-older-rambles-about-selectors)
 
 # Appendix
 
